@@ -1,66 +1,79 @@
-# 🎮 Tic Tac Toe Game
+# Tic Tac Toe
 
-A simple and interactive Tic Tac Toe (Noughts and Crosses) game built using HTML, CSS, and JavaScript. Play against another player on the same device with a clean and responsive UI.
+A polished, responsive Tic Tac Toe game made with vanilla HTML, CSS, and JavaScript. Play a local match with a friend or take on the computer, customize the game, and keep track of your results.
 
+## Features
 
-## 🚀 Features
+- **Two ways to play:** local two-player mode or single-player mode against the computer.
+- **Three computer difficulty levels:**
+  - **Easy:** the computer chooses an available square at random.
+  - **Medium:** the computer looks for winning moves, blocks immediate threats, and prefers the center and corners.
+  - **Hard:** the computer uses the minimax algorithm to play optimally.
+- **Choose who starts:** X, O, or a randomly selected mark. The selection applies to each new round.
+- **Custom names:** give X and O player names in two-player mode.
+- **Scoreboard:** keeps separate win totals for X and O, plus the number of draws.
+- **Persistent settings:** game mode, names, difficulty, starting mark, sound preference, and scores are saved in browser local storage.
+- **Undo:** take back the previous move in two-player mode. Against the computer, undo the latest player/computer turn; if the computer starts, its opening move can also be undone.
+- **Game feedback:** animated marks, highlighted winning squares, a confetti celebration for a win, and a draw result screen.
+- **Optional sound effects:** toggle sound on or off.
+- **Keyboard controls:** press **1–9** to choose a square, reading left to right and top to bottom:
 
-- Two-player mode
-- Responsive UI for desktop and mobile
-- Win detection (horizontal, vertical, diagonal)
-- Draw detection
-- Reset game functionality
+  | 1 | 2 | 3 |
+  | --- | --- | --- |
+  | 4 | 5 | 6 |
+  | 7 | 8 | 9 |
 
-## 🛠️ Technologies Used
+- **Responsive interface:** adapts to mobile and desktop screens and supports reduced-motion preferences.
+- **Google Fonts:** uses **Syne** for headings and game marks, and **Outfit** for interface text. The fonts fall back to system sans-serif fonts if Google Fonts cannot be reached.
+- **No dependencies or build step:** the game runs directly in a modern browser.
 
-- **HTML** – Structure of the game
-- **CSS** – Styling and layout
-- **JavaScript** – Game logic and interactivity
+## Getting started
 
-## 📁 Project Structure
+### Open directly
 
-tic-tac-toe/
-├── index.html
-├── style.css
-├── script.js
-└── README.md
+1. Download or clone the project.
+2. Open `index.html` in a modern web browser.
+3. Choose a game mode and start playing.
 
+### Run from a local web server
 
+You can optionally serve the project with any static file server. For example, with Python installed:
 
-## ⚙️ How to Run
+```bash
+python -m http.server 8000
+```
 
-1. Clone or download this repository.
-2. Open the `index.html` file in your browser.
-3. Start playing!
+Then open [http://localhost:8000](http://localhost:8000) in your browser.
 
-# Clone the repository
-git clone https://github.com/Manish367/Tic_Tac_Toe.git
+An internet connection is only needed to download the Google Fonts; gameplay itself does not require a server or external service.
 
-# Open the project folder
-cd Tic_Tac_Toe
+## How to play
 
-# Open index.html in your browser
-📌 Game Rules
-The game is played on a 3x3 grid.
+1. Select **Two players** or **vs Computer**.
+2. Set **First move** to X, O, or Random.
+3. In computer mode, select an AI difficulty. In two-player mode, optionally enter player names.
+4. Take turns selecting empty squares. The first player to make a horizontal, vertical, or diagonal line of three wins. If every square is filled without a winning line, the round is a draw.
 
-Player 1 is "X", Player 2 is "O".
+Use **New round** to play again while keeping the scoreboard. Use **Undo move** to take back a move. **Reset scoreboard** clears the win and draw totals and starts a fresh round.
 
-Players take turns putting their marks in empty squares.
+## Project files
 
-The first player to get 3 of their marks in a row (vertically, horizontally, or diagonally) wins.
+```text
+.
+├── index.html   # Page structure and game interface
+├── style.css    # Layout, responsive styling, and animations
+├── app.js       # Game rules, AI, controls, sound, and saved settings
+├── README.md    # Project documentation
+└── LICENSE      # Project license
+```
 
-If all 9 squares are filled and no player has 3 in a row, the game ends in a draw.
+## Technologies
 
-💡 Future Improvements
-Add a single-player mode (vs computer with AI)
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- Google Fonts (Syne and Outfit)
 
-Add player names
+## License
 
-Add score tracking
-
-Sound effects and animations
-
-📄 License
-This project is licensed under the MIT License.
-
-Made with ❤️ using HTML, CSS, and JavaScript.
+See [LICENSE](LICENSE) for license details.
